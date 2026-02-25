@@ -1,5 +1,7 @@
 # Health Reminder
 
+[中文说明](README_CN.md)
+
 A macOS menu bar application that reminds you to take regular breaks. Built with Swift and SwiftUI.
 
 ## Features
